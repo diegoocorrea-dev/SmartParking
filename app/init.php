@@ -1,10 +1,11 @@
 <?php
 /** Inicialização central do SmartParking: sessão, PDO, CSRF e autenticação. */
-const DB_HOST = '127.0.0.1';
-const DB_PORT = '3309';
-const DB_NAME = 'smartparking';
-const DB_USER = 'root';
-const DB_PASS = 'senai@123'; // Em produção, use variável de ambiente.
+define('DB_HOST', getenv('DB_HOST') ?: '127.0.0.1');
+define('DB_PORT', getenv('DB_PORT') ?: '3306');
+define('DB_NAME', getenv('DB_DATABASE') ?: 'smartparking');
+define('DB_USER', getenv('DB_USERNAME') ?: 'smartparking');
+define('DB_PASS', getenv('DB_PASSWORD') ?: 'senai@123');
+
 if (session_status() === PHP_SESSION_NONE) {
     session_set_cookie_params(['lifetime' => 0, 'path' => '/', 'httponly' => true, 'secure' => !empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off', 'samesite' => 'Lax']);
     session_start();
