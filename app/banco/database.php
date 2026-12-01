@@ -14,7 +14,7 @@ function database(): PDO
     $port = getenv('DB_PORT') ?: '3306';
     $database = getenv('DB_DATABASE') ?: 'integrador';
     $username = getenv('DB_USERNAME') ?: 'integrador';
-    $password = getenv('DB_PASSWORD') ?: '';
+    $password = getenv('DB_PASSWORD') ?: '.';
 
     $dsn = "mysql:host={$host};port={$port};dbname={$database};charset=utf8mb4";
 
@@ -26,4 +26,4 @@ function database(): PDO
 
     return $connection;
 }
-
+    
