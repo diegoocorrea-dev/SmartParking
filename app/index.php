@@ -361,7 +361,7 @@ $cfg = config_preco();
         // Bloco 1
         $titulo1 = "SOBRE";
         $titulo2 = ' <span class="destaques">NÓS</span>';
-        $descricao = 'Simplificando seu carregamento e sua gestão de estacionamentos, com <span class="destaquesr"><strong>tecnoogia e sustentabilidade </strong></span>.';
+        $descricao = 'Simplificando seu carregamento e sua gestão de estacionamentos, com <span class="destaquesr"><strong>tecnologia e sustentabilidade </strong></span>.';
         $heading1 = "Inclusão Total e";
         $heading2 = "Gestão Inteligente.";
         $paragrafo = "SmartParking simplifica operações e maximiza sua receita. Nosso sistema inclusivo abrange todos os veículos (carros, motos, híbridos e elétricos), com faturamento preciso, carregadores elétricos, sistema de segurança completo e monitoramento em tempo real. Estamos prontos para o futuro! ";
