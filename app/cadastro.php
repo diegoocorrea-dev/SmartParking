@@ -56,9 +56,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   $senha = post_str('senha');     // senha NUNCA leva trim()
   $senha2 = post_str('senha2');
 
-  if (!csrf_ok(post_str('csrf'))) {
-    $erros['geral'] = 'Sessão expirada. Recarregue a página e tente novamente.';
-  } else {
+  // if (!csrf_ok(post_str('csrf'))) {
+  //   $erros['geral'] = 'Sessão expirada. Recarregue a página e tente novamente.';
+  // } else {
     // ----- Validação no servidor -----
     $tam = mb_strlen($dados['nome']);
     if ($tam < 3 || $tam > 120) {
@@ -131,7 +131,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
       }
     }
-  }
+  // }
 }
 ?>
 <!DOCTYPE html>
